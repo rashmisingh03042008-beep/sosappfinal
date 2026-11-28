@@ -1,0 +1,34 @@
+{
+  "name": "Kavach",
+  "short_name": "Kavach",
+  "description": "One-tap SOS, automated Safe Walk check-in timers, and live location sharing.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF8F5",
+  "theme_color": "#14161A",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Trigger SOS",
+      "short_name": "SOS",
+      "description": "Open Kavach directly on the SOS emergency screen",
+      "url": "/?action=sos",
+      "icons": [{ "src": "/icon.svg", "sizes": "any" }]
+    },
+    {
+      "name": "Start Safe Walk",
+      "short_name": "Safe Walk",
+      "description": "Set an automated check-in timer",
+      "url": "/safewalk",
+      "icons": [{ "src": "/icon.svg", "sizes": "any" }]
+    }
+  ]
+}

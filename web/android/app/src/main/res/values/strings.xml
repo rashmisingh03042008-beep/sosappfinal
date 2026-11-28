@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Kavach — Personal Safety</string>
+    <string name="title_activity_main">Kavach — Personal Safety</string>
+    <string name="package_name">com.kawach.sakshiprahari</string>
+    <string name="custom_url_scheme">com.kawach.sakshiprahari</string>
+</resources>

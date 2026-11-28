@@ -1,0 +1,6 @@
+node_modules
+dist
+.env
+.kavach-mock-db.json
+*.log
+.aws-sam
